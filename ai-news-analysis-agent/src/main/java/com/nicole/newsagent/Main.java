@@ -27,6 +27,12 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        // KUMA evaluation entry point: java -jar app.jar --eval-session
+        if (args.length == 1 && args[0].equals("--eval-session")) {
+            EvalMain.main(args);
+            return; // EvalMain.main() will System.exit internally
+        }
+
         CliOptions opts = CliOptions.parse(args);
 
         // Help / parse errors → print usage and exit

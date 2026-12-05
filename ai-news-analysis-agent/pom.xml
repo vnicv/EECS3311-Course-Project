@@ -68,6 +68,13 @@
       <version>1.17.2</version>
     </dependency>
 
+    <!-- org.json for EvalMain's JSON-line protocol (KUMA evaluation) -->
+    <dependency>
+      <groupId>org.json</groupId>
+      <artifactId>json</artifactId>
+      <version>20240303</version>
+    </dependency>
+
     <!-- Switch to Junit 5 for Testing-->
     <dependency>
       <groupId>org.junit.jupiter</groupId>

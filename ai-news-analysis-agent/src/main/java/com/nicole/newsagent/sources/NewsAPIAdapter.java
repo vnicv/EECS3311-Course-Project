@@ -25,6 +25,45 @@ public class NewsAPIAdapter implements NewsSourceAdapter {
     private final ObjectMapper objectMapper;
 
     public NewsAPIAdapter() {
+        // 1) Local dev: your .env lives under ./ai-news-analysis-agent (relative to the working directory you launch from)
+        String key = null;
+        try {
+            Dotenv local = Dotenv.configure()
+                    .directory("./ai-news-analysis-agent")
+                    .ignoreIfMissing()
+                    .load();
+            key = local.get("NEWS_API_KEY");
+        } catch (Exception ignored) {
+            // .env not present or unreadable — fall through.
+        }
+
+        // 2) Default dotenv search (working dir and parents)
+        if (key == null || key.isBlank()) {
+            try {
+                Dotenv dotenv = Dotenv.configure().ignoreIfMissing().load();
+                key = dotenv.get("NEWS_API_KEY");
+            } catch (Exception ignored) {
+                // ignore
+            }
+        }
+
+        // 3) Environment variable — what Docker / KUMA evaluation uses.
+        if (key == null || key.isBlank()) {
+            key = System.getenv("NEWS_API_KEY");
+        }
+
+        this.apiKey = key;
+        if (this.apiKey == null || this.apiKey.isBlank()) {
+            System.err.println("WARNING: NEWS_API_KEY not found in .env or environment.");
+            System.err.println("Working dir: " + System.getProperty("user.dir"));
+        }
+
+        this.httpClient = HttpClient.newHttpClient();
+        this.objectMapper = new ObjectMapper();
+    }
+
+    /* 
+    public NewsAPIAdapter() {
         // Load my news api key from .env file (never commited)
         Dotenv dotenv = Dotenv.configure().directory("./ai-news-analysis-agent").ignoreIfMissing().load();
         this.apiKey = dotenv.get("NEWS_API_KEY");
@@ -37,6 +76,7 @@ public class NewsAPIAdapter implements NewsSourceAdapter {
         this.httpClient = HttpClient.newHttpClient();
         this.objectMapper = new ObjectMapper();
     }
+    */
 
     @Override
     public List<Article> fetchArticles(String query) {
