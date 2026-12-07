@@ -28,6 +28,26 @@ public class PlanningEngine {
     }
 
     public String answerQuery(String query) {
+        try {
+            return assistant.chat(query);
+        } catch (IllegalArgumentException e) {
+            String message = e.getMessage();
+
+            if (message != null
+                    && message.contains("Tools are currently not supported by this model")) {
+                return "I couldn't process this natural-language request because the configured "
+                        + "Llama 3 model does not support the tool calling this feature requires. "
+                        + "The request was not completed. Use a supported command from 'help', "
+                        + "or switch to a model that supports tool calling.";
+            }
+
+            // Preserve unrelated IllegalArgumentExceptions so real bugs remain visible.
+            throw e;
+        }
+    }
+    /* 
+    public String answerQuery(String query) {
         return assistant.chat(query);
     }
+    */
 }

@@ -122,7 +122,6 @@ public final class EvalMain {
                         "save <i> | source <i> | clusters | timeline | briefing | feed | " +
                         "history [clear] | topic create|list|delete ... | track <name> | " +
                         "untrack <name> | tracked | refresh-tracked | ask <question>";
-
             case "fetch":
                 return doFetch(controller, rest);
             case "list":
@@ -164,6 +163,9 @@ public final class EvalMain {
             case "refresh-tracked":
                 controller.simulateTopicRefresh();
                 return "Refresh complete.";
+            case "ask":
+                if (rest.isEmpty()) return "[ERROR] Usage: ask <question>";
+                return controller.answerQuery(rest);
             default:
                 // Free-form fallback: route through the natural-language agent.
                 return controller.answerQuery(input);
