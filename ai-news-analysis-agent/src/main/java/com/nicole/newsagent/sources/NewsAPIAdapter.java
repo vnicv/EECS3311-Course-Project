@@ -172,8 +172,8 @@ public class NewsAPIAdapter implements NewsSourceAdapter {
             }
 
             // Truncate to 3000 chars for faster LLM processing
-            if (extractedText.length() > 300) {
-                extractedText = extractedText.substring(0, 300) + "...";
+            if (extractedText.length() > 3000) {
+                extractedText = extractedText.substring(0, 3000) + "...";
             }
 
             return extractedText;

@@ -173,8 +173,8 @@ public class RSSAdapter implements NewsSourceAdapter {
     // Truncate the scraped content to 3000 chars for faster LLM processing
     private String truncate(String text) {
         if (text == null) return "";
-        if (text.length() > 300) {
-            return text.substring(0, 300) + "...";
+        if (text.length() > 3000) {
+            return text.substring(0, 3000) + "...";
         }
         return text;
     }
