@@ -1,0 +1,104 @@
+{
+  "input_id": "step-2",
+  "status": "completed",
+  "output": "Personalized feed (10 items):\n  1. 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time\n      https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss\n  2. A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter\n      https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss\n  3. Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'\n      https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss\n  4. Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns\n      https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss\n  5. Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral\n      https://www.bbc.co.uk/news/videos/c3qj5kp8754ro?at_medium=RSS&at_campaign=rss\n  6. Two men guilty of killing teenage girl in row over boy\n      https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss\n  7. Investment firm AJ Bell latest to be hit by suspected cyber-attack\n      https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss\n  8. 'No squeamishness' in grooming gangs inquiry, says chairwoman\n      https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss\n  9. Russia confirms Christmas and New Year ceasefires in Ukraine\n      https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss\n  10. Israel's new cabinet approves inquiry into 7 October 2023 attack\n      https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss\n",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_10f4073ed88f406a99fb9c4ac70b00c4",
+      "case_id": "case_29e116c8742949b38637bc77d295d909",
+      "input_id": "step-2",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_10f4073ed88f406a99fb9c4ac70b00c4",
+      "input_id": "step-2",
+      "step_id": "step-2",
+      "submission_id": "submission-1086ada7939a50fe6105c18638a07b64",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "305dc817f969781de7aca4fdfa5d5831b06170e8496d40ecf803150603009df8",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "605cdba59c2b19e9057a6f68140b37ab12271065332e9cd0dce0df9f47f2d3c0"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Case 06: submissions were saved, but KUMA did not produce a Judge report.

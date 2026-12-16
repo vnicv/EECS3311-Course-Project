@@ -13,6 +13,8 @@ import java.util.UUID;
 */
 
 import com.nicole.newsagent.agent.AgentController;
+import com.nicole.newsagent.ai.IntentParser;
+import com.nicole.newsagent.ai.LLMClient;
 import com.nicole.newsagent.gui.NewsDashboard;
 //import com.nicole.newsagent.models.Article;
 

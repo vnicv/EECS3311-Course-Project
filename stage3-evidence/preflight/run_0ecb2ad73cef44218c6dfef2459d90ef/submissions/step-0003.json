@@ -1,0 +1,96 @@
+{
+  "input_id": "step-4",
+  "status": "completed",
+  "output": "Fetched 10 articles from RSS for 'technology':\n  0. UK must build more data centres to support AI, says ex-PM Blair\n  1. Meta resolves outage after Instagram, Facebook and WhatsApp go down\n  2. Anthropic boss says 'we don't know how' AI models work\n  3. Should India's bank customers be worried about their money?\n  4. Ryanair and Jet2 hit by data breach on 575,000 passengers\n  5. Jensen Huang was unsure if he had security clearance. How is that possible?\n  6. Harry, Meghan and ex-PMs' passports appear to have been exposed in breach\n  7. Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems\n  8. Acorn Computers co-founder Chris Curry dies aged 80\n  9. Oil price falls to lowest since August on US-Iran war peace hopes\n\n=== DAILY BRIEFING ===\nGenerated from 20 articles across 10 story clusters.\n\n--- Story 1 (2 article(s)) ---\nHeadline: UK must build more data centres to support AI, says ex-PM Blair\nSource: https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss\nUK must build more data centres to support AI, says ex-PM Blair Image source, Getty Images By Zoe Kleinman Technology & AI editor Published 2 hours ago Former Prime Minister Sir Tony Blair has said the UK urgently needs to build more data centres in order to achieve the country's AI ambitions.\n\n--- Story 2 (2 article(s)) ---\nHeadline: Meta resolves outage after Instagram, Facebook and WhatsApp go down\nSource: https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss\nMeta resolves outage after Instagram, Facebook and WhatsApp go down Image source, Getty Images ByLiv McMahon, Technology reporter and Peter Hoskins, Business reporter Published 14 December 2026, 09:52 GMT Updated 5 hours ago An outage affecting Meta platforms that saw Instagram, Facebook and WhatsAp...\n\n--- Story 3 (2 article(s)) ---\nHeadline: Anthropic boss says 'we don't know how' AI models work\nSource: https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss\nAnthropic boss says 'we don't know how' AI models work To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, The BBC's Chris Vallance explains why even AI's creators don't always know how it makes decisions.\n\n--- Story 4 (2 article(s)) ---\nHeadline: Should India's bank customers be worried about their money?\nSource: https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss\nShould India's bank customers be worried about their money? Image source, Getty Images Image caption, Governments worldwide are stepping up warnings over cyber-attacks, online scams and threats to critical infrastructure ByRachita Prasad BBC News, Mumbai Published 13 December 2026 \"The news about cy...\n\n--- Story 5 (2 article(s)) ---\nHeadline: Ryanair and Jet2 hit by data breach on 575,000 passengers\nSource: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss\nRyanair and Jet2 hit by data breach on 575,000 passengers Image source, Getty Images ByLucy Hooker, Business reporter and Claire Keenan Published 11 December 2026 Updated 12 December 2026 Ryanair and Jet2 are among the latest companies to have been hit by a cyber-security incident where customer dat...\n\n--- Story 6 (2 article(s)) ---\nHeadline: Jensen Huang was unsure if he had security clearance. How is that possible?\nSource: https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss\nJensen Huang was unsure if he had security clearance. Image source, Reuters Image caption, Nvidia CEO Jensen Huang has put the company at the centre of major US national security concerns ByKali Hays, Technology reporter and Rachel Clun, Business reporter Published 11 December ...\n\n--- Story 7 (2 article(s)) ---\nHeadline: Harry, Meghan and ex-PMs' passports appear to have been exposed in breach\nSource: https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss\nHarry, Meghan and ex-PMs' passports appear to have been exposed in breach To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, Impact 'very real', says security analyst who says he exploited flaws ByJames Gregory and Greg McKenzie Published 1...\n\n--- Story 8 (2 article(s)) ---\nHeadline: Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems\nSource: https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss\nFlaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems To play this video you need to enable JavaScript in your browser. This video can not be played Figure caption, It was 'not too difficult' to access passport data across six countries, security researcher tells ...\n\n--- Story 9 (2 article(s)) ---\nHeadline: Acorn Computers co-founder Chris Curry dies aged 80\nSource: https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss\nAcorn Computers co-founder Chris Curry dies aged 80 Image source, Centre for Computing History ByTom Gerken Technology reporter Published 11 December 2026 One of the leading figures in British computer science, Chris Curry, has died aged 80. He was best known for co-founding Acorn Computers in the l...\n\n--- Story 10 (2 article(s)) ---\nHeadline: Oil price falls to lowest since August on US-Iran war peace hopes\nSource: https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss\nOil price falls to lowest since August on US-Iran war peace hopes Image source, Getty Images ByTom Espiner Business reporter Published 11 December 2026 Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy suppl...\n\n\n[LIMITATION] Forecast contracts, monitoring, resolution, and revision are not supported. [LIMITATION] Recurring briefing schedules and occurrence checks are not supported.",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_0ecb2ad73cef44218c6dfef2459d90ef",
+      "case_id": "java-course-preflight",
+      "input_id": "step-4",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_0ecb2ad73cef44218c6dfef2459d90ef",
+      "input_id": "step-4",
+      "step_id": "step-4",
+      "submission_id": "submission-e7805d5ba4f28f2e07fd233a6fdf2143",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "98546e639871ceeaca796a5b59781682645943903737e8f43edf36623bff8401",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "58c5d7fead6c75c1ecb03b45f3ef85760da0c72698ef6cdbba542f59f58e4994"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

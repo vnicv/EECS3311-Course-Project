@@ -1,0 +1,104 @@
+{
+  "input_id": "step-1",
+  "status": "completed",
+  "output": "Fetched 10 articles from RSS for '':\n  0. 'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time\n  1. A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter\n  2. Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'\n  3. Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns\n  4. Watch: Eamonn Holmes remembered as 'titan of broadcasting' at his funeral\n  5. Two men guilty of killing teenage girl in row over boy\n  6. Investment firm AJ Bell latest to be hit by suspected cyber-attack\n  7. 'No squeamishness' in grooming gangs inquiry, says chairwoman\n  8. Russia confirms Christmas and New Year ceasefires in Ukraine\n  9. Israel's new cabinet approves inquiry into 7 October 2023 attack\n",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_10f4073ed88f406a99fb9c4ac70b00c4",
+      "case_id": "case_29e116c8742949b38637bc77d295d909",
+      "input_id": "step-1",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_10f4073ed88f406a99fb9c4ac70b00c4",
+      "input_id": "step-1",
+      "step_id": "step-1",
+      "submission_id": "submission-c6efdce2a57282f66ac38b924d75cb0d",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "4995a04d0c6a8b5657f6bc87be75da469cb41465d6647f993ad82b9a08b05234",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "0dce8aa07d0ce7e3ee58e2ae5b2ad5da87805f453e8344ed776d727a20e3b9dd"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}
